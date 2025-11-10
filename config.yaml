@@ -1,0 +1,6 @@
+symbol: "ETH/USDC"
+order_slice_size: 5.0
+total_order_size: 50.0
+slice_delay: 0.3
+target_spread: 0.15
+spread_check_interval: 0.5
